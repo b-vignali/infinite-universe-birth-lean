@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Lean 4 formalization of “How can an infinite universe be born?”"
+  description: >-
+    The events of an expanding universe with flat infinite space form a Poisson
+    process whose intensity is the volume of spacetime, and causality makes them a
+    partially ordered set. A list of births is a random sequence of distinct events,
+    possibly not all of them, in which no event comes before one of its causes and,
+    given the set of the first k events, all their causal orders are equally likely;
+    its law is called an order-invariant measure (Brightwell and Luczak). This project
+    decides, for three classes of expansions, whether such a list exists; the general
+    case is open. Causal pasts are assumed to have finite volume. There is almost
+    surely no list if time runs from 0 to infinity and the derivative of the scale
+    factor a is essentially bounded at late times (Theorem A); moreover the first
+    element of a uniform causal order of a large finite down-set escapes every bounded
+    region. For expansions nearly linear at late times there is almost surely a list
+    if and only if the birth blur is finite, and then there is one in which every event
+    is born (Theorem B (1)). The birth blur is the integral of l^2 dv over v >= 0,
+    where V is the volume before a given time per unit of comoving space, v = log V and
+    l = V / a^(d+1). With a future horizon and an infinite volume V, there is almost
+    surely a list in which every event is born (Theorem B (2)).
+  authors: ["Benoit Vignali"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Benoit Vignali"]
+
+classification:
+  arxiv: ["math.PR", "math-ph"]
+  msc2020: ["60C05", "06A07", "60G55", "83F05", "83C45"]
+
+sources:
+  - title: "How can an infinite universe be born?"
+    authors: ["Benoit Vignali"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25733559"
+    location: "Theorems A and B, Definitions 1.1, 1.2 and 1.3"
+    relationship: formalizes
+    note: "The article gives its own proofs, some of them different from the formal ones, the other theorems and the earlier work."
+  - title: "Order-invariant measures on fixed causal sets"
+    authors: ["Graham Brightwell", "Malwina Luczak"]
+    type: paper
+    id: "https://arxiv.org/abs/0901.0242"
+    relationship: background
+    note: "Order-invariant measures on a fixed causal set, and the question for a Poisson process in the quadrant (Section 11)."
+  - title: "Order-invariant measures on causal sets"
+    authors: ["Graham Brightwell", "Malwina Luczak"]
+    type: paper
+    id: "https://arxiv.org/abs/0901.0240"
+    relationship: background
+    note: "The general notion of order-invariant measure."
+
+related_formalizations:
+  - title: "Tau Ceti"
+    id: "https://github.com/TauCetiProject/tauceti"
+    relationship: builds-on
+    note: "Provides the existence and simplicity of Poisson random measures, the Brunn-Minkowski inequality and McDiarmid's inequality."
+
+status:
+  scope: >-
+    Theorem A and the two parts of Theorem B, with all the hypotheses of the article
+    and no other. Not formalized: the criteria equivalent to a finite birth blur (such
+    as the convergence of the integral of t / a^2), the examples of the article other
+    than a = 1, a = t and a = e^t for t > 0, the volume theorem, and the other results of
+    the article.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.6 (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent wrote the definitions, the statements and the proofs, compiled them
+        against Mathlib and Tau Ceti, and ran the axiom check, lake comparator and
+        independent kernels.
+  spend_usd: "not tracked"
+  notes: >-
+    The Lean development and the documentation were produced by the AI system under
+    the direction and responsibility of the author.
+
+fidelity:
+  divergences: >-
+    Time is the proper time t, not the conformal time. The causal order is defined
+    directly: (t, x) precedes (t', x') if t <= t' and |x' - x| is at most the integral
+    of 1 / a from t to t'; that this is the causal order of the Lorentzian metric is
+    not formalized. The finite volume of causal pasts, a standing assumption of the
+    article, is an explicit hypothesis. The Poisson process is a random set given by
+    its numbers of points, on any probability space. Definition 1.3 is written with
+    derivatives with respect to t. Several proofs differ from those of the article:
+    in Theorem A and Theorem B (1) the step of the descent under barriers is proved
+    without the volume theorem of the article, and Theorem B (1) needs no Brownian motion. The spacetime volume is
+    defined as a(t)^d dt dx, not derived from the metric. Definition 1.1 is stated for any
+    partially ordered measurable space; that the sprinkling is almost surely countably
+    infinite with finite pasts is not a hypothesis. Lists are indexed from 0. No other divergence is known.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["Claude (Anthropic), in sessions that had not written the proofs"]
+  notes: >-
+    Separate sessions of the same AI system compared the formal statements with those
+    of the article. No human specialist has reviewed the formalization.
+
+alignment:
+  namespace: UniverseBirth
+  statements:
+    - source: "Theorem A"
+      lean: UniverseBirth.no_first_event
+      module: Solution
+      status: "proved"
+    - source: "Theorem B (1)"
+      lean: UniverseBirth.birth_threshold
+      module: Solution
+      status: "proved"
+    - source: "Theorem B (2)"
+      lean: UniverseBirth.birth_of_horizon
+      module: Solution
+      status: "proved"
+
+acknowledgements: "Lean 4, Mathlib and Tau Ceti. The verification scripts come from PalomarTemplate."

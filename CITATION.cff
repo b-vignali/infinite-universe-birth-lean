@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the article and this software."
+type: software
+title: "Lean 4 formalization of “How can an infinite universe be born?”"
+version: 1.0.0
+date-released: "2026-12-29"
+doi: "10.5281/zenodo.25733561"
+license: Apache-2.0
+repository-code: "https://github.com/b-vignali/infinite-universe-birth-lean"
+authors:
+  - family-names: Vignali
+    given-names: Benoit
+    orcid: "https://orcid.org/0009-0007-3541-4077"
+    affiliation: "Independent researcher, France"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - causal sets
+  - order-invariant measures
+  - Poisson process
+preferred-citation:
+  type: article
+  title: "How can an infinite universe be born?"
+  year: 2026
+  doi: "10.5281/zenodo.25733559"
+  publisher:
+    name: Zenodo
+  authors:
+    - family-names: Vignali
+      given-names: Benoit
+      orcid: "https://orcid.org/0009-0007-3541-4077"
+      affiliation: "Independent researcher, France"
