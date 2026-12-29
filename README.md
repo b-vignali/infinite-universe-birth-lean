@@ -1,7 +1,9 @@
-# How can an infinite universe be born? Lean 4 proofs
+# How the expansion of space shapes order-invariant and Gibbs measures on sprinkled causal sets: Lean 4 proofs
 
 This project proves in Lean 4 two theorems of the article
-B. Vignali, *How can an infinite universe be born?* (2026), https://doi.org/10.5281/zenodo.25733559.
+B. Vignali, *How the expansion of space shapes order-invariant and Gibbs measures on sprinkled
+causal sets* (2026), https://doi.org/10.5281/zenodo.25733559
+(version 1.0 had the title *How can an infinite universe be born?*).
 
 ## The result in simple words
 
@@ -131,8 +133,10 @@ system. No human specialist has reviewed the formalization.
 
 Please cite the article and this software (see [`CITATION.cff`](CITATION.cff)):
 
-- B. Vignali, *How can an infinite universe be born?*, Zenodo (2026), https://doi.org/10.5281/zenodo.25733559.
-- B. Vignali, *Lean 4 formalization of "How can an infinite universe be born?"*, version 1.0.0, Zenodo (2026),
+- B. Vignali, *How the expansion of space shapes order-invariant and Gibbs measures on sprinkled causal sets*,
+  Zenodo (2026), https://doi.org/10.5281/zenodo.25733559.
+- B. Vignali, *Lean 4 formalization of "How the expansion of space shapes order-invariant and Gibbs
+  measures on sprinkled causal sets"*, version 1.0.1, Zenodo (2026),
   https://doi.org/10.5281/zenodo.25733561.
 
 ## Licence

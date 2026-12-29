@@ -10,7 +10,8 @@ public import UniverseBirth.Basic.OrderInvariant
 /-!
 # Statements of Theorems A and B
 
-They are Theorems A and B of the article *How can an infinite universe be born?*. This file contains
+They are Theorems A and B of the article *How the expansion of space shapes order-invariant
+and Gibbs measures on sprinkled causal sets*. This file contains
 the definitions, the few lemmas needed to write them, and the statements: `TheoremA`, `TheoremB1` and
 `TheoremB2` are propositions, proved in `NoFirstEvent/TheoremA.lean`, `Threshold/TheoremB1.lean` and
 `Horizon/TheoremB2.lean`. The same definitions are repeated in `Challenge.lean` at the root.

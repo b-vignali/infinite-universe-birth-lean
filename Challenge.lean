@@ -10,9 +10,9 @@ public import Mathlib
 /-!
 # In which expanding universes can the events be born one at a time?
 
-This file states Theorem A and the two parts of Theorem B of the article *How can an infinite
-universe be born?* It uses Mathlib only and contains everything that has to be read in order to know
-what is proved. The three `sorry` below are deliberate placeholders: `Solution.lean` proves the same
+This file states Theorem A and the two parts of Theorem B of the article *How the expansion
+of space shapes order-invariant and Gibbs measures on sprinkled causal sets*. It uses Mathlib only and
+contains everything that has to be read in order to know what is proved. The three `sorry` below are deliberate placeholders: `Solution.lean` proves the same
 statements without `sorry`.
 
 **The question.** A spacetime with the metric `-dt² + a(t)² |dx|²`, where `x` runs over the whole space

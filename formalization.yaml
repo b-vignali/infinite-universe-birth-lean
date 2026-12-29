@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Lean 4 formalization of “How can an infinite universe be born?”"
+  name: "Lean 4 formalization of “How the expansion of space shapes order-invariant and Gibbs measures on sprinkled causal sets”"
   description: >-
     The events of an expanding universe with flat infinite space form a Poisson
     process whose intensity is the volume of spacetime, and causality makes them a
@@ -30,7 +30,7 @@ classification:
   msc2020: ["60C05", "06A07", "60G55", "83F05", "83C45"]
 
 sources:
-  - title: "How can an infinite universe be born?"
+  - title: "How the expansion of space shapes order-invariant and Gibbs measures on sprinkled causal sets"
     authors: ["Benoit Vignali"]
     type: paper
     id: "https://doi.org/10.5281/zenodo.25733559"
