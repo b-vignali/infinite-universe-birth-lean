@@ -160,7 +160,8 @@ public import UniverseBirth.Volume.UpperBoundGridCube
 /-!
 # In which expanding universes can the events be born one at a time?
 
-The Lean proofs of Theorems A and B of *How can an infinite universe be born?*. This file imports the
-whole library. The statements are in `UniverseBirth/Basic/Statements.lean`, and again, on Mathlib alone,
+The Lean proofs of Theorems A and B of *How the expansion of space shapes order-invariant
+and Gibbs measures on sprinkled causal sets*. This file imports the whole library.
+The statements are in `UniverseBirth/Basic/Statements.lean`, and again, on Mathlib alone,
 in `Challenge.lean`.
 -/
